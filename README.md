@@ -1,86 +1,88 @@
-# Hi, I'm Santhosh Kumar 👋
+# Hi 👋, I'm Santhosh
 
-### Full-Stack Developer | React | JavaScript | Node.js
+\<h3 align="center">Full-Stack Engineer · React · Node.js · AI & Automation\</h3>
 
-Software Developer with **4+ years of professional experience** in frontend development, specializing in building scalable, responsive, and user-friendly web applications.
-
-Currently expanding my expertise in **backend development and full-stack engineering**, working with Node.js, Express.js, MongoDB, and PostgreSQL.
-
-I enjoy solving engineering problems, understanding systems under the hood, and continuously improving my development skills.
-
----
-
-### About Me
-
-- 💼 4+ years of professional experience in frontend development.
-- ⚛️ Strong foundation in React, JavaScript, and TypeScript.
-- 🚀 Expanding into backend development with Node.js and Express.js.
-- 🗄️ Learning database design and management with MongoDB and PostgreSQL.
-- 🧠 Practicing Data Structures & Algorithms and problem-solving.
-- ☁️ Exploring DevOps, cloud technologies, and AI-powered applications.
-- 🎯 Focused on becoming a well-rounded Full-Stack Engineer.
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/santhosh-sn-743b49233/](https://www.linkedin.com/in/santhosh-sn-743b49233/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:santhoshsndeveloper\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Santhoshkumar5645&style=for-the-badge&color=blue&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Santhoshkumar5645\&style=for-the-badge\&color=blue\&label=PROFILE+VIEWS)" />
+\</p>
 
 ---
 
-### Tech Stack
+### 🙋‍♂️ About Me
 
-**Frontend**
+I'm a **Full-Stack Engineer with 4+ years of professional software development experience**, passionate about building clean, scalable, and user-friendly web applications.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+I work across the JavaScript ecosystem, building interactive interfaces with **React** and developing backend services, REST APIs, authentication, and database-driven applications using **Node.js and Express.js**.
 
-**Backend & Database**
+I'm also exploring the world of **AI and automation**, experimenting with large language models, AI integrations, and workflow automation tools like n8n and Make.com. I'm interested in building intelligent applications that solve real-world problems and improve productivity.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+- 💻 **Building** — Full-stack applications using React, Node.js, Express, and databases.
+- 🤖 **Exploring** — AI, LLMs, prompt engineering, AI agents, and AI-powered applications.
+- ⚙️ **Automating** — Business workflows and integrations using n8n and Make.com.
+- 🔐 **Focused on** — REST API design, authentication, database management, and scalable backend architecture.
+- 🧠 **Learning** — System design, DSA, DevOps, cloud technologies, and AI engineering.
+- 🎯 **Interested in** — Building practical products, SaaS applications, and intelligent automation solutions.
+- 🤝 **Open to** — Collaborating on full-stack, AI, and automation projects.
 
 ---
 
-### Currently Learning
+### 🛠️ Tech Stack & Tools
 
-- Backend development and REST API architecture.
-- Authentication and authorization.
-- Database design, SQL, and query optimization.
-- System design and scalable application architecture.
-- DevOps, Docker, and cloud infrastructure.
-- AI integration and workflow automation.
+**Frontend Development**
+
+
+
+
+
+
+
+\
+
+
+**Backend & Databases**
+
+
+
+\
+
+
+**AI & Automation**
+
+
+
+\
+
+
+**Developer Tools**
+
+
+
+
+
+![VS Code]\([https://img.shields.io/badge/VS](https://img.shields.io/badge/VS) Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-### GitHub Statistics
+### 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Santhoshkumar5645&show_icons=true&theme=default&hide_border=true&rank_icon=github" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santhoshkumar5645&layout=compact&theme=default&hide_border=true" height="165" />
-
-</div>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Santhoshkumar5645&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=Santhoshkumar5645\&show_icons=true\&theme=transparent\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Santhoshkumar5645&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Santhoshkumar5645\&layout=compact\&theme=transparent\&hide_border=true)" height="165" /> \</p>
 
 ---
 
-### Connect With Me
+### 🤝 Connect With Me
 
-- LinkedIn: [Santhosh Kumar](https://www.linkedin.com/in/santhosh-sn-743b49233/)
-- GitHub: [@Santhoshkumar5645](https://github.com/Santhoshkumar5645)
-- Email: [santhoshsndeveloper@gmail.com](mailto:santhoshsndeveloper@gmail.com)
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/santhosh-sn-743b49233/](https://www.linkedin.com/in/santhosh-sn-743b49233/)">LinkedIn\</a> ·
+&#x20; \<a href="mailto\:santhoshsndeveloper\@gmail.com">Email\</a> ·
+&#x20; \<a href="[https://github.com/Santhoshkumar5645](https://github.com/Santhoshkumar5645)">GitHub\</a>
+\</p>
 
----
+**Thanks for visiting my profile!**
 
-*Building. Learning. Improving.*
+*Building solutions, exploring possibilities, and continuously evolving as an engineer.*
