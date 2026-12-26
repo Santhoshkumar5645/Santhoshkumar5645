@@ -1,8 +1,6 @@
-# Hi 👋, I'm Santhosh
+<h1 align="center">Hi 👋, I'm Santhosh</h1>
 
-<p align="center">
-  <strong>Full-Stack Engineer · React · Node.js · AI & Automation</strong>
-</p>
+<h3 align="center">Full-Stack Engineer · React · Node.js · AI & Automation</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/santhosh-sn-743b49233/">
@@ -11,7 +9,6 @@
   <a href="mailto:santhoshsndeveloper@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Santhoshkumar5645&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
@@ -20,12 +17,13 @@
 
 I'm a **Full-Stack Engineer with 4+ years of professional software development experience**, focused on building reliable, scalable, and user-friendly web applications.
 
-I work across the JavaScript ecosystem—from developing responsive interfaces with **React** to building backend services and REST APIs with **Node.js and Express**. I also work with relational and NoSQL databases, including **PostgreSQL and MongoDB**.
+I work across the JavaScript ecosystem—from developing responsive interfaces with **React** to building backend services and REST APIs with **Node.js and Express**. I work with relational and NoSQL databases, and I'm expanding my experience with caching, messaging, background jobs, authentication, and application infrastructure.
 
-Alongside full-stack development, I'm exploring **AI-powered applications and workflow automation**. I use tools such as ChatGPT, Claude, n8n, and Make.com to learn, experiment, and explore ways to make software and business workflows more effective.
+Alongside full-stack development, I'm exploring **AI-powered applications and workflow automation**. I use tools such as ChatGPT, Claude, n8n, and Make.com to experiment with AI integrations and more efficient workflows.
 
 - 💻 **Building** — Full-stack web applications with React, Node.js, and databases.
-- 🧩 **Engineering** — REST APIs, authentication, backend logic, and data-driven features.
+- 🧩 **Engineering** — REST APIs, authentication, file uploads, and backend services.
+- 🗃️ **Working with** — SQL and NoSQL databases, caching, and asynchronous job processing.
 - 🤖 **Exploring** — LLMs, AI integrations, and AI-powered product features.
 - ⚙️ **Automating** — Workflows and integrations with n8n and Make.com.
 - 📚 **Improving** — System design, data structures and algorithms, and software architecture.
@@ -42,6 +40,9 @@ Alongside full-stack development, I'm exploring **AI-powered applications and wo
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=FFFFFF)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=FFFFFF)
+![Material UI](https://img.shields.io/badge/Material--UI-007FFF?style=flat-square&logo=mui&logoColor=FFFFFF)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF)
@@ -50,9 +51,18 @@ Alongside full-stack development, I'm exploring **AI-powered applications and wo
 **Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=FFFFFF)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=FFFFFF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=FFFFFF)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=FFFFFF)
+![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-5B6ABF?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-4B5563?style=flat-square)
+![File Uploads](https://img.shields.io/badge/File_Uploads-555555?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF)
+![Google OAuth](https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=FFFFFF)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=FFFFFF)
+![BullMQ](https://img.shields.io/badge/BullMQ-CB3837?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=FFFFFF)
 
 **AI & Automation**
 
@@ -71,20 +81,19 @@ Alongside full-stack development, I'm exploring **AI-powered applications and wo
 
 ---
 
-## 📊 GitHub Stats
+<h3 align="center">🤝 Connect With Me</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Santhoshkumar5645&show_icons=true&hide_border=true&theme=transparent" alt="Santhosh's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santhoshkumar5645&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <a href="https://www.linkedin.com/in/santhosh-sn-743b49233/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Santhoshkumar5645">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:santhoshsndeveloper@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
-
----
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Santhosh Kumar](https://www.linkedin.com/in/santhosh-sn-743b49233/)
-- **GitHub:** [@Santhoshkumar5645](https://github.com/Santhoshkumar5645)
-- **Email:** [santhoshsndeveloper@gmail.com](mailto:santhoshsndeveloper@gmail.com)
 
 <p align="center">
   <em>Building useful software, exploring AI, and automating what matters.</em>
